@@ -14,6 +14,13 @@ class Pirate():
         self.ship_xoffset = 0
         self.ship_yoffest = 0
 
+    # def __init__(self, xpos, ypos, height, width):
+    #     self.xpos = xpos
+    #     self.ypos = ypos
+    #     self.height = height
+    #     self.width = width
+    
+
     def plot_me(self, p):
         #box frame
         x_coordinates=[self.xpos,self.xpos+self.width,self.xpos+self.width,self.xpos,self.xpos]
